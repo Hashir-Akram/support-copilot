@@ -1,0 +1,47 @@
+[
+  {
+    "id": "TCK-C1390745",
+    "customer_email": "bob@example.com",
+    "subject": "Lost Access to Account Email",
+    "description": "I lost access to my account email and cannot log in at all. Please assist me in recovering my account.",
+    "priority": "high",
+    "status": "open",
+    "created_at": "2026-08-16T19:07:45.268482+00:00"
+  },
+  {
+    "id": "TCK-E1E722B5",
+    "customer_email": "alice@example.com",
+    "subject": "Request to Cancel Subscription",
+    "description": "Customer has requested to cancel their subscription plan.",
+    "priority": "normal",
+    "status": "open",
+    "created_at": "2026-08-16T19:13:45.073672+00:00"
+  },
+  {
+    "id": "TCK-D0FECF4E",
+    "customer_email": "carol@example.com",
+    "subject": "Integration with Calendar App",
+    "description": "I would like to know if your app can integrate with my calendar app. Please provide details on this integration.",
+    "priority": "normal",
+    "status": "open",
+    "created_at": "2026-08-16T19:23:32.721844+00:00"
+  },
+  {
+    "id": "TCK-F7A5294A",
+    "customer_email": "alice@example.com",
+    "subject": "Request to Cancel Plan",
+    "description": "I would like to cancel my subscription plan.",
+    "priority": "normal",
+    "status": "open",
+    "created_at": "2026-08-16T19:41:26.946685+00:00"
+  },
+  {
+    "id": "TCK-2604CA88",
+    "customer_email": "alice@example.com",
+    "subject": "Assistance Needed to Add User",
+    "description": "I would like to know how to add a user to my Business plan.",
+    "priority": "normal",
+    "status": "open",
+    "created_at": "2026-08-16T20:04:06.290268+00:00"
+  }
+]

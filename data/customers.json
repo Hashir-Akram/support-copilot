@@ -1,0 +1,26 @@
+[
+  {
+    "email": "alice@example.com",
+    "name": "Alice Chen",
+    "plan": "Business",
+    "status": "active",
+    "renewal_date": "2026-09-01",
+    "seats": 5
+  },
+  {
+    "email": "bob@example.com",
+    "name": "Bob Martinez",
+    "plan": "Free",
+    "status": "active",
+    "renewal_date": null,
+    "seats": 1
+  },
+  {
+    "email": "carol@example.com",
+    "name": "Carol Nguyen",
+    "plan": "Business",
+    "status": "past_due",
+    "renewal_date": "2026-08-10",
+    "seats": 42
+  }
+]
